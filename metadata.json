@@ -1,0 +1,8 @@
+{
+  "name": "Meyve Meydanı Sandbox",
+  "description": "Kare pixel meyve karakterleri, sohbet baloncukları, yiyecek/içecek tepkileri, gerçekçi silah fizikleri, ambulans ve meyve polisleriyle 2D sandbox fizik oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
