@@ -1,0 +1,14 @@
+{
+  "background_color": "#ffffff",
+  "description": "Kare pixel meyve karakterleri, sohbet baloncukları, zehirli yiyecek/içecek tepkileri, gerçekçi silahlar, ambulans ve meyve polisleriyle 2D fizik sandbox oyunu.",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Fruit Plaza",
+  "orientation": "landscape-primary",
+  "scope": "/Fruit-Plaza/",
+  "short_name": "Fruit Plaza (FTP)",
+  "start_url": "/Fruit-Plaza/",
+  "theme_color": "#ffffff",
+  "id": "Fru98it543berry987",
+  "lang": "tr"
+}
